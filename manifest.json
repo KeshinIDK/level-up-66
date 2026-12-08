@@ -3,9 +3,9 @@
   "short_name": "Level Up 66",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#090c13",
-  "theme_color": "#0a0d15",
-  "description": "A free 66-day self-improvement RPG and habit tracker.",
+  "background_color": "#06121b",
+  "theme_color": "#06121b",
+  "description": "A free 66-day self-improvement RPG, routine tracker, and player status system.",
   "icons": [
     {
       "src": "icon.svg",
