@@ -1,0 +1,19 @@
+{
+  "name": "Level Up 66 \u2014 Free Habit RPG",
+  "short_name": "Level Up 66",
+  "description": "A free 66-day self-improvement quest tracker.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d1b",
+  "theme_color": "#080d1b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
