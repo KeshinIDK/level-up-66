@@ -1,32 +1,23 @@
-# Level Up 66 — free installable web app
+# Level Up 66 v2
 
-## Included
-- `index.html`: full app
-- `manifest.json`: installable app metadata
-- `sw.js`: offline caching service worker
-- `icon.svg`: app icon
+A free, mobile-first 66-day self-improvement RPG web app.
 
-## Put it online for free
-A Progressive Web App needs to be served from HTTPS (or localhost). An HTML file opened directly from Files cannot install the service worker.
+## Update the existing GitHub Pages site
+1. Open your `level-up-66` repository on GitHub.
+2. Choose **Add file → Upload files**.
+3. Upload `index.html`, `manifest.json`, `sw.js`, and `icon.svg` from this package.
+4. When GitHub asks, confirm replacing the existing files, then **Commit changes**.
+5. Wait a few minutes, then reopen the app. If the old version remains, close the Home Screen app and open the website in Safari once to refresh.
 
-### Option A: GitHub Pages
-1. Create a free GitHub account if you don't have one.
-2. Create a public repository named `level-up-66`.
-3. Upload all four files in this folder to the repository root. Rename `level-up-66.html` to `index.html` if needed (the included file is already `index.html`).
-4. In the repository, open Settings → Pages.
-5. Under Build and deployment, choose Deploy from a branch, select `main` and `/ (root)`, then Save.
-6. Wait for the Pages URL to appear.
-7. On your iPhone, open that URL in Safari → Share → Add to Home Screen.
+## Features
+- Personalized 3-step onboarding and starter quest plan
+- Daily quests with difficulty and XP rewards; add, edit, delete, complete/reopen
+- Level/rank/XP progression and daily streak tracking
+- 66-day campaign map and achievement badges
+- Focus timer, breathing guide, journal, learning prompts
+- Motivational cards and saved card collection
+- Hard Mode settings, data export/import, local-only storage
+- PWA manifest and offline service worker
 
-### Option B: Netlify Drop
-1. Open https://app.netlify.com/drop in a browser.
-2. Sign in if prompted.
-3. Upload the whole folder (or a ZIP of its contents).
-4. Open the HTTPS site URL on your iPhone in Safari → Share → Add to Home Screen.
-
-## Data and privacy
-Your progress is stored in local browser storage on your device. Use Progress → Export my data to create a backup. Import backup restores a previous JSON export. There is no account, backend, subscription, or ad service in this version. Data does not automatically sync between devices.
-
-## Notes
-- This is an original hobby project inspired by the general idea of gamified self-improvement; it does not copy the linked app's code or branding.
-- It is a web app/PWA, not an App Store-published native iOS app.
+## Privacy / limitations
+This version stores its data in the current browser's local storage. There is no account, server sync, push notification system, AI coach, app blocking, or Apple Health integration. Export a backup before clearing Safari data or changing devices. This independent project is not affiliated with Life Reset.
